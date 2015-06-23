@@ -7,5 +7,7 @@
 
 ### Documents
 
+[Iso-X指令](https://github.com/kaiyuanl/gem5/wiki/Iso-X%E6%8C%87%E4%BB%A4)
+
 
 
