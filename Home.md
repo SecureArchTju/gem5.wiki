@@ -17,6 +17,15 @@ Feel free to create and edit any content you consider necessary.
 ## FAQ
 ### How to use Git
 
+Install Git in Linux
+
+    $ sudo apt-get install git
+
+Clone repo from online github
+
+    $ git clone https://github.com/kaiyuanl/gem5.git
+
+
 ### How to edit Wiki
 
 [认识与入门 Markdown](http://sspai.com/25137)
