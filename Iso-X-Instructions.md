@@ -28,10 +28,11 @@ To support compartment management operations, 6 new instructions are added to th
 该指令有5个参数，分别为表示compartment ID的comp_id，表示compartment起始地址以及大小的comp_base，comp_size，表示compartment所使用页表起始地址以及大小的cpt_base，cpt_size。
 
 用户进程将参数通过系统调用传递给操作系统。
-
+![comp_init1](https://cloud.githubusercontent.com/assets/8860516/8345477/411e20d4-1b22-11e5-9341-23066cd96a92.png)
 操作系统找到一个未使用的compartment ID，并根据compartment所用的页表大小找到一段连续的内存，其后执行Comp_Init指令。
-
+![comp_init2](https://cloud.githubusercontent.com/assets/8860516/8345485/784690b4-1b22-11e5-8a02-e6d75e6284df.png)
 Iso-X硬件执行具体操作，包括将Comp_Init指令的参数填入ID所对应的CT entry中，并清空页表所要使用的内存页。
+![comp_init3](https://cloud.githubusercontent.com/assets/8860516/8345543/207738b0-1b23-11e5-9733-c4cac60e28ff.png)
 
 ### cpage_map
 该指令有4个参数，分别为表示compartment ID的comp_id，表示虚拟地址的virt_addr，表示物理地址的phys_addr以及内存页状态位的page_permission_bits。
