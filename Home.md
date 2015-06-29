@@ -14,6 +14,16 @@ Feel free to create and edit any content you consider necessary.
 
 [Iso-X Memory Access](https://github.com/kaiyuanl/gem5/wiki/Iso-X-Memory-Access)
 
+## Coding
+
+### Code Styling
+
+Please follow [Gem5 Code Styling](http://gem5.org/Coding_Style)
+
+### Commit Notification
+
+By adding email address to [Webhooks & Services](https://github.com/kaiyuanl/gem5/settings/hooks/), you can receive notification when someone commit code change to repo.
+
 ## FAQ
 ### How to use Git
 
