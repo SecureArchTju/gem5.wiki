@@ -31,6 +31,21 @@ Run
 
 to get all flags.
 
+## Add Custom debug flag 'IsoX'
+
+Add code to SConscript (under any sub directory you want)
+
+    DebugFlag('IsoX', "IsoX operations")
+
+Include debug/IsoX.hh to use debug flag you define
+
+    #include "debug/IsoX.hh"
+    ...
+       DPRINTF(IsoX, "This is a Iso-X operation!\n");
+    ...
+
+Compile and run gem5 with option `--debug-flags=IsoX`, you can trace all operations about Iso-X.
+
 ## Useful gdb command
 
 bt
