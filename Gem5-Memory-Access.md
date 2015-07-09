@@ -147,3 +147,24 @@ TLB::getTE(TlbEntry **te, RequestPtr req, ThreadContext *tc, Mode mode,
     return NoFault;
 }
 </pre>
+
+### Send request to slave port
+<pre>
+Ticked::ClockEvent::process
+Minor::Pipeline::evaluate
+Minor::Execute::evaluate
+Minor::Execute::commit
+Minor::Execute::commitInst
+Minor::Execute::executeMemRefInst
+ArmISAInst::LOAD_IMM_AY_PN_SN_UN_WN_SZ4::initiateAcc
+readMemTiming
+Minor::ExecContext::readMem  (WriteMem)
+Minor::LSQ::pushRequest
+Minor::LSQ::SingleDataRequest::startAddrTranslation
+ArmISA::TLB::translateTiming
+ArmISA::TLB::translateComplete
+Minor::LSQ::SingleDataRequest::finish
+Minor::LSQ::tryToSendToTransfers 
+Minor::LSQ::tryToSend 
+MasterPort::sendTimingReq
+</pre>
