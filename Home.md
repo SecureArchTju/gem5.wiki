@@ -4,15 +4,15 @@ Feel free to create and edit any content you consider necessary.
 
 ## Gem5
 
-[Debugging Gem5](https://github.com/kaiyuanl/gem5/wiki/Debugging-Gem5)
+[Debugging Gem5](https://github.com/SecureArchTju/gem5/wiki/Debugging-Gem5)
 
-[Gem5 Memory Access](https://github.com/kaiyuanl/gem5/wiki/Gem5-Memory-Access)
+[Gem5 Memory Access](https://github.com/SecureArchTju/gem5/wiki/Gem5-Memory-Access)
 
 ## New Security Architecture
 
-[Iso-X Instructions](https://github.com/kaiyuanl/gem5/wiki/Iso-X-Instructions)
+[Iso-X Instructions](https://github.com/SecureArchTju/gem5/wiki/Iso-X-Instructions)
 
-[Iso-X Memory Access](https://github.com/kaiyuanl/gem5/wiki/Iso-X-Memory-Access)
+[Iso-X Memory Access](https://github.com/SecureArchTju/gem5/wiki/Iso-X-Memory-Access)
 
 ## Coding
 
@@ -22,7 +22,7 @@ Please follow [Gem5 Code Styling](http://gem5.org/Coding_Style)
 
 ### Commit Notification
 
-By adding email address to [Webhooks & Services](https://github.com/kaiyuanl/gem5/settings/hooks/), you can receive notification when someone commit code change to repo.
+By adding email address to [Webhooks & Services](https://github.com/SecureArchTju/gem5/settings/hooks/), you can receive notification when someone commit code change to repo.
 
 ## FAQ
 ### How to use Git
@@ -33,7 +33,7 @@ Install Git in Linux
 
 Clone repo from online github
 
-    $ git clone https://github.com/kaiyuanl/gem5.git
+    $ git clone https://github.com/SecureArchTju/gem5.git
 
 
 ### How to edit Wiki
@@ -42,6 +42,6 @@ Clone repo from online github
 
 [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/)
 
-[Wiki中如何上传图片](https://github.com/kaiyuanl/gem5/wiki/How-to-upload-image-to-Wiki)
+[Wiki中如何上传图片](https://github.com/SecureArchTju/gem5/wiki/How-to-upload-image-to-Wiki)
 
 
